@@ -1,0 +1,20 @@
+GUI bagimliliklari taklit edildi; Windows entegrasyonu gercek ortamda test edilmedi.
+test_baslangic_komutu (test_main.GorevTestleri.test_baslangic_komutu) ... ok
+test_birlesik_filtre_ve_arama (test_main.GorevTestleri.test_birlesik_filtre_ve_arama) ... ok
+test_bozuk_json (test_main.GorevTestleri.test_bozuk_json) ... ok
+test_eklenme_sirasi (test_main.GorevTestleri.test_eklenme_sirasi) ... ok
+test_gizleme_ve_tepsi_guvenligi (test_main.GorevTestleri.test_gizleme_ve_tepsi_guvenligi) ... ok
+test_hatirlatici (test_main.GorevTestleri.test_hatirlatici) ... ok
+test_json_ve_eski_kayit (test_main.GorevTestleri.test_json_ve_eski_kayit) ... ok
+test_kayit_hatasi_bellegi_degistirmez (test_main.GorevTestleri.test_kayit_hatasi_bellegi_degistirmez) ... ok
+test_oncelik_siralama (test_main.GorevTestleri.test_oncelik_siralama) ... ok
+test_sayaclar (test_main.GorevTestleri.test_sayaclar) ... ok
+test_tarih_siralama (test_main.GorevTestleri.test_tarih_siralama) ... ok
+test_tepsi_komut_kuyrugu (test_main.GorevTestleri.test_tepsi_komut_kuyrugu) ... ok
+test_veri_tasima_eskiyi_korur (test_main.GorevTestleri.test_veri_tasima_eskiyi_korur) ... ok
+test_yazma_hatasi_eski_dosya_korunur (test_main.GorevTestleri.test_yazma_hatasi_eski_dosya_korunur) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.009s
+
+OK
